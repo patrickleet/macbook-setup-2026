@@ -38,10 +38,8 @@ if [[ -r "${XDG_CACHE_HOME:-$HOME/.cache}/p10k-instant-prompt-${(%):-%n}.zsh" ]]
 fi
 
 # ── Docker Host ────────────────────────────────────────────────────
-# Dory is the default engine. Set DOCKER_HOST so CLIs and SDKs that
-# ignore docker contexts (and would otherwise try /var/run/docker.sock)
-# talk to Dory. Dory injects ~/.dory/bin on PATH when the app starts.
-export DOCKER_HOST="unix://${HOME}/.dory/dory.sock"
+# Point Docker SDKs that use DOCKER_HOST directly at OrbStack's socket.
+export DOCKER_HOST="unix://${HOME}/.orbstack/run/docker.sock"
 
 # ── Theme (direct source, no plugin manager) ───────────────────────
 source ~/.antigen/bundles/romkatv/powerlevel10k/powerlevel10k.zsh-theme
@@ -145,6 +143,9 @@ source ~/.antigen/bundles/zsh-users/zsh-syntax-highlighting/zsh-syntax-highlight
 
 # I can't stop typing code to open projects
 alias code=zed
+# >>> atc shims >>>
+export PATH='/Users/patrickleet/.local/share/atc/shims/bin':"$PATH"
+# <<< atc shims <<<
 # >>> atc tool shims >>>
 # ATC-launched harness sessions set ATC_TOOL_SHIMS_DIR; keep it first on PATH.
 if [[ -n ${ATC_TOOL_SHIMS_DIR-} && -d $ATC_TOOL_SHIMS_DIR ]]; then
