@@ -59,7 +59,7 @@ pipx = "1.19.3"
 "github:hops-ops/hops-cli" = { version = "0.57.2", rename_exe = "hops" }
 "github:hops-ops/distributed" = { version = "4.12.3", minimum_release_age = "0s" }
 "github:knative/client" = "knative-v1.23.0"
-"github:nkzw-tech/codiff" = "1.22.0"
+"github:nkzw-tech/codiff" = "1.23.1"
 "github:unbounded-tech/vnext" = "1.16.7"
 "github:harmony-labs/meta" = "path:~/.cargo"
 terraform = "1.17.3"
