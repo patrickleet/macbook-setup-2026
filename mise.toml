@@ -35,7 +35,7 @@ gh = "2.107.0"
 op = "2.38.1"
 stripe-cli = "1.56.2"
 flyctl = "0.5.28"
-pipx = "1.20.0"
+pipx = "1.21.1"
 "pipx:gimme-aws-creds" = "2.8.2"
 "pipx:git-filter-repo" = "2.47.0"
 
