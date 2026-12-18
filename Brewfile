@@ -14,6 +14,10 @@ brew "docker-buildx"
 brew "helm-ls"
 brew "tree"
 
+# --- Virtualization ---
+tap "openai/tools"
+brew "openai/tools/tart"
+
 # --- hops local: kiac backend (Apple silicon k8s via apple/container) ---
 # https://github.com/saiyam1814/kiac — each node is a lightweight VM.
 # hops: `hops local start --backend kiac` → cluster hops, context kiac-hops
@@ -36,6 +40,7 @@ cask "arc"
 # --- Development ---
 cask "zed"
 cask "ghostty"
+cask "visual-studio-code"
 
 # --- Communication ---
 cask "zoom"
