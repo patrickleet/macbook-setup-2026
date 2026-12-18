@@ -152,7 +152,9 @@ To enable background updates on macOS, install the included LaunchAgent:
 ~/dev/macbook-setup/scripts/install-auto-updates.sh
 ```
 
-It writes `~/Library/LaunchAgents/com.patrickleet.macbook-setup.mise-updates.plist` and logs to `~/Library/Logs/macbook-setup-mise-updates*.log`. The agent runs on login and hourly at `:15`, synchronizing `main` before applying pinned mise versions.
+It writes `~/Library/LaunchAgents/com.patrickleet.macbook-setup.mise-updates.plist` and logs to `~/Library/Logs/macbook-setup-mise-updates*.log`. The agent runs on login and hourly at `:15`, synchronizing `main` before applying pinned mise versions. Output is written line by line, so `tail -f` on the log shows progress while a run is in flight.
+
+When a run refuses to start or a step fails, `update-tools.sh` posts a macOS notification with the reason. A run that keeps failing the same way notifies again at most every six hours, and the next successful run resets that. Notifications are sent through `osascript`, so they appear under Script Editor in System Settings → Notifications.
 
 To remove that LaunchAgent later:
 
