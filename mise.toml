@@ -57,7 +57,7 @@ pipx = "1.22.0"
 # renovate: datasource=github-tags depName=gitkb/atc versioning=semver-coerced
 # "github:gitkb/atc" = "0.1.8"
 "github:hops-ops/hops-cli" = { version = "0.57.5", rename_exe = "hops" }
-"github:hops-ops/distributed" = { version = "5.1.5", minimum_release_age = "0s" }
+"github:hops-ops/distributed" = { version = "5.4.0", minimum_release_age = "0s" }
 "github:knative/client" = "knative-v1.23.0"
 "github:nkzw-tech/codiff" = "2.1.2"
 "github:unbounded-tech/vnext" = "1.16.7"
