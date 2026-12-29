@@ -47,7 +47,7 @@ pipx = "1.22.0"
 # =============================================================================
 "npm:typescript" = "7.1.2"
 "npm:@openai/codex" = "0.180.0"
-"npm:@xai-official/grok" = { version = "1.0.116", npm_args = "--ignore-scripts=false --allow-scripts=@xai-official/grok" }
+"npm:@xai-official/grok" = { version = "1.0.122", npm_args = "--ignore-scripts=false --allow-scripts=@xai-official/grok" }
 
 # =============================================================================
 # Tools installed from GitHub releases
